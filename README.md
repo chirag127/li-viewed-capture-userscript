@@ -1,3 +1,5 @@
+> Maintained in [chirag127/li-viewed-capture-userscript](https://github.com/chirag127/li-viewed-capture-userscript). [Install](https://raw.githubusercontent.com/chirag127/li-viewed-capture-userscript/main/li-viewed-capture.user.js) · [Catalog](https://chirag127.github.io/userscripts/)
+
 # LinkedIn Viewed Capture
 
 Captures the who-viewed list before LinkedIn truncates it, paging and deduping into an exportable table.
@@ -7,7 +9,7 @@ Captures the who-viewed list before LinkedIn truncates it, paging and deduping i
 Follow the [install guide](https://github.com/chirag127/userscript-install-guide), then install:
 
 ```
-https://github.com/chirag127/li-viewed-capture-userscript/raw/main/li-viewed-capture-userscript.user.js
+https://raw.githubusercontent.com/chirag127/li-viewed-capture-userscript/main/li-viewed-capture.user.js
 ```
 
 ## Usage

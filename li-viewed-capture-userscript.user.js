@@ -8,9 +8,9 @@
 // @match        https://www.linkedin.com/me/profile-views/*
 // @icon         https://www.linkedin.com/favicon.ico
 // @homepageURL  https://github.com/chirag127/li-viewed-capture-userscript
-// @supportURL   https://github.com/chirag127/li-viewed-capture-userscript/issues
-// @downloadURL  https://github.com/chirag127/li-viewed-capture-userscript/raw/main/li-viewed-capture-userscript.user.js
-// @updateURL    https://github.com/chirag127/li-viewed-capture-userscript/raw/main/li-viewed-capture-userscript.user.js
+// @supportURL  https://github.com/chirag127/li-viewed-capture-userscript/issues
+// @downloadURL  https://raw.githubusercontent.com/chirag127/li-viewed-capture-userscript/main/li-viewed-capture.user.js
+// @updateURL  https://raw.githubusercontent.com/chirag127/li-viewed-capture-userscript/main/li-viewed-capture.user.js
 // @grant        none
 // @noframes
 // @run-at       document-idle
