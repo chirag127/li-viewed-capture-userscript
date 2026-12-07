@@ -16,6 +16,29 @@ https://raw.githubusercontent.com/chirag127/li-viewed-capture-userscript/main/li
 
 Open the profile-views page, press the 👁 chip (Alt+V), Capture, then export.
 
+- Capture scrolls the page and collects each `/in/` profile link once.
+- Stop ends the scroll loop. It also stops on its own after 6 idle rounds.
+- CSV and JSON download `profile-views.csv` or `profile-views.json`. Copy puts the URLs on the clipboard.
+
+## Configuration
+
+None. There are no settings. Data stays in memory until the page reloads.
+
+## Test
+
+```sh
+node --check li-viewed-capture.user.js
+```
+
+This checks syntax only. See [okf/commands.md](okf/commands.md).
+
+## Layout
+
+- `li-viewed-capture.user.js`: the userscript (the product).
+- `li-viewed-capture-userscript.user.js`: identical copy.
+- `okf/`: knowledge bundle ([index](okf/index.md)).
+- `AGENTS.md`: agent rules.
+
 ## Limits
 
 - Free tier only shows a recent slice; older viewers are behind premium
