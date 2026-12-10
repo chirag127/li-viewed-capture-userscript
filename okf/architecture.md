@@ -23,5 +23,6 @@ Rows live in memory only. Reloading the page loses them. The panel shows the las
 
 ## Files
 
-- `li-viewed-capture.user.js`: the product, referenced by `@updateURL` and `@downloadURL`.
-- `li-viewed-capture-userscript.user.js`: byte-identical copy (checked with `cmp`). Its purpose is not documented [GUESS: legacy name kept for old install links].
+- `li-viewed-capture.user.js`: the product, referenced by `@updateURL` and `@downloadURL`. It is the only script file.
+
+The v1.0.0 release shipped as `li-viewed-capture-userscript.user.js`. A byte-identical copy under that name was removed on 2026-12-10. Installs that still point at the old name must reinstall from the README link.

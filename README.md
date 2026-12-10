@@ -35,7 +35,6 @@ This checks syntax only. See [okf/commands.md](okf/commands.md).
 ## Layout
 
 - `li-viewed-capture.user.js`: the userscript (the product).
-- `li-viewed-capture-userscript.user.js`: identical copy.
 - `okf/`: knowledge bundle ([index](okf/index.md)).
 - `AGENTS.md`: agent rules.
 

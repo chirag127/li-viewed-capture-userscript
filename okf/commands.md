@@ -23,18 +23,6 @@ OK
 
 This checks syntax only, not live-site behavior.
 
-## Copy parity check
-
-```sh
-cmp li-viewed-capture.user.js li-viewed-capture-userscript.user.js && echo SAME
-```
-
-Healthy output (verified 2026-12-07):
-
-```text
-SAME
-```
-
 ## Manual check
 
 Install through the [install guide](https://github.com/chirag127/userscript-install-guide). Open the profile-views page, press Alt+V, Capture, and watch the console for errors.
